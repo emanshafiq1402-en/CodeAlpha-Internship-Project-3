@@ -51,7 +51,6 @@ git init
 git add .
 git commit -m "Music generation project"
 git branch -M main
-git remote add origin https://github.com/<your-username>/CodeAlpha_MusicGeneration.git
+git remote add origin https://github.com/emanshafiq1402-en/CodeAlpha-Internship-Project-3
 git push -u origin main
 ```
-(Create the empty repo named `CodeAlpha_MusicGeneration` on github.com first.)
